@@ -1,0 +1,570 @@
+/* ==========================================
+   0. VARIÁVEIS CSS WS HOTEL
+   ========================================== */
+:root {
+  --bg-principal: #F5F3EF;
+  --bg-secundario: #EDEAE4;
+  --destaque-ouro: #C9A96E;
+  --destaque-escuro: #2C2C2C;
+  --texto-principal: #1A1A1A;
+  --texto-secundario: #6B6B6B;
+  --borda: #D9D4CC;
+}
+
+/* ==========================================
+   0b. ANIMAÇÕES GLOBAIS
+   ========================================== */
+@keyframes gradientMove {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.gradient-animate {
+  background: linear-gradient(135deg, #1c1a19 0%, #2C2A29 50%, rgba(169,146,125,0.08) 100%);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* Fade-in + slide-up via IntersectionObserver */
+.animar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.animar.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Linha dourada animada sob títulos */
+.titulo-animado {
+  display: inline-block;
+  position: relative;
+}
+.titulo-animado::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #A9927D;
+  transition: width 0.6s ease;
+}
+.titulo-animado.visivel::after {
+  width: 60px;
+}
+
+/* Hover elegante em botões */
+.btn-hover-gold {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.btn-hover-gold:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 20px rgba(184, 146, 106, 0.45);
+}
+
+/* Paleta quente WS Hotel */
+.ws-cream    { background-color: #F2EDE4; }
+.ws-cream-2  { background-color: #E8DDD0; }
+.ws-amber    { color: #B8926A; }
+.ws-amber-bg { background-color: #B8926A; }
+.ws-brown    { color: #3D2B1F; }
+.ws-brown-bg { background-color: #3D2B1F; }
+.ws-text     { color: #1A1209; }
+.ws-muted    { color: #6B5A4E; }
+
+/* Linha decorativa âmbar */
+.ws-divider {
+  width: 48px;
+  height: 3px;
+  background: #B8926A;
+  border-radius: 2px;
+}
+
+/* Cards quentes */
+.ws-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 28px rgba(61,43,31,0.08);
+  border: 1px solid rgba(184,146,106,0.15);
+}
+
+/* Separador em onda SVG */
+.wave-separator {
+  line-height: 0;
+  overflow: hidden;
+}
+.wave-separator svg {
+  display: block;
+  width: 100%;
+}
+
+/* Textura pontilhada decorativa */
+.textura-pontilhada {
+  background-image: radial-gradient(circle, rgba(169,146,125,0.13) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Cards com bordas arredondadas e sombra suave */
+.card-elegante {
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+}
+
+/* ==========================================
+   1. FONTES E TIPOGRAFIA LUXURY
+   ========================================== */
+h1, h2, h3, h4, h5, h6, .font-serif, .font-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  letter-spacing: -0.02em;
+}
+
+body, p, span, button, input {
+  font-family: 'Montserrat', sans-serif !important;
+  line-height: 1.6;
+}
+
+.tracking-luxury {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+/* ==========================================
+   2. TAILWIND IMPORTS E CONFIGURAÇÕES
+   ========================================== */
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-card-border: hsl(var(--card-border));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-popover-border: hsl(var(--popover-border));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-primary-border: var(--primary-border);
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-secondary-border: var(--secondary-border);
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-muted-border: var(--muted-border);
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-border: var(--accent-border);
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-destructive-border: var(--destructive-border);
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-primary-border: var(--sidebar-primary-border);
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-accent-border: var(--sidebar-accent-border);
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  /* Cores Personalizadas WS Hotel */
+  --color-gold: #8B7D6B;
+  --color-nature: #286B43;
+  --color-nature-dark: #1A4D2F;
+  --color-sand: #E6DFD5;
+  --color-charcoal: #333333;
+  --color-warm-brown: #634933;
+  --color-offwhite: #F8F9FA;
+
+  --font-sans: var(--app-font-sans);
+  --font-serif: var(--app-font-serif);
+  --font-mono: var(--app-font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* ==========================================
+   3. LIGHT MODE — WS Hotel Luxury Palette
+   ========================================== */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  --background: 210 17% 98%;
+  --foreground: 20 5% 16%;
+  --border: 30 18% 82%;
+  --input: 30 18% 82%;
+  --ring: 27 22% 57%;
+
+  --card: 32 25% 92%;
+  --card-foreground: 20 5% 16%;
+  --card-border: 30 18% 82%;
+
+  --sidebar: 32 25% 92%;
+  --sidebar-foreground: 20 5% 16%;
+  --sidebar-border: 30 18% 82%;
+  --sidebar-primary: 27 22% 57%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 32 30% 87%;
+  --sidebar-accent-foreground: 20 5% 16%;
+  --sidebar-ring: 27 22% 57%;
+
+  --popover: 210 17% 98%;
+  --popover-foreground: 20 5% 16%;
+  --popover-border: 30 18% 82%;
+
+  --primary: 27 22% 57%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 32 30% 87%;
+  --secondary-foreground: 20 5% 16%;
+  --muted: 32 25% 92%;
+  --muted-foreground: 20 8% 42%;
+  --accent: 22 30% 30%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+
+  --chart-1: 27 22% 57%;
+  --chart-2: 22 30% 30%;
+  --chart-3: 32 30% 87%;
+  --chart-4: 210 17% 98%;
+  --chart-5: 20 5% 16%;
+
+  --app-font-sans: "Montserrat", sans-serif;
+  --app-font-serif: "Cormorant Garamond", Georgia, serif;
+  --app-font-mono: Menlo, monospace;
+  --radius: .375rem;
+
+  --shadow-2xs: 0px 1px 2px 0px rgba(99,73,51, 0.06);
+  --shadow-xs: 0px 2px 4px 0px rgba(99,73,51, 0.08);
+  --shadow-sm: 0px 2px 8px 0px rgba(99,73,51, 0.10), 0px 1px 2px -1px rgba(99,73,51, 0.06);
+  --shadow: 0px 4px 12px 0px rgba(99,73,51, 0.12), 0px 2px 4px -2px rgba(99,73,51, 0.08);
+  --shadow-md: 0px 6px 16px 0px rgba(99,73,51, 0.14), 0px 4px 8px -2px rgba(99,73,51, 0.10);
+  --shadow-lg: 0px 10px 24px 0px rgba(99,73,51, 0.16), 0px 6px 12px -4px rgba(99,73,51, 0.10);
+  --shadow-xl: 0px 16px 32px 0px rgba(99,73,51, 0.18), 0px 8px 16px -6px rgba(99,73,51, 0.12);
+  --shadow-2xl: 0px 24px 48px 0px rgba(99,73,51, 0.20);
+
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+/* ==========================================
+   4. DARK MODE
+   ========================================== */
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+
+  --background: 20 5% 13%;
+  --foreground: 32 25% 92%;
+  --border: 20 8% 22%;
+  --input: 20 8% 22%;
+  --ring: 27 22% 57%;
+  --card: 20 5% 17%;
+  --card-foreground: 32 25% 92%;
+  --card-border: 20 8% 22%;
+  --sidebar: 20 5% 17%;
+  --sidebar-foreground: 32 25% 92%;
+  --sidebar-border: 20 8% 22%;
+  --sidebar-primary: 27 22% 57%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 20 5% 22%;
+  --sidebar-accent-foreground: 32 25% 92%;
+  --sidebar-ring: 27 22% 57%;
+  --popover: 20 5% 17%;
+  --popover-foreground: 32 25% 92%;
+  --popover-border: 20 8% 22%;
+  --primary: 27 22% 57%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 20 5% 22%;
+  --secondary-foreground: 32 25% 92%;
+  --muted: 20 5% 20%;
+  --muted-foreground: 32 15% 65%;
+  --accent: 27 22% 57%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --chart-1: 27 22% 57%;
+  --chart-2: 22 30% 40%;
+  --chart-3: 32 25% 72%;
+  --chart-4: 20 5% 30%;
+  --chart-5: 32 25% 92%;
+
+  --shadow-2xs: 0px 1px 2px 0px rgba(0,0,0, 0.20);
+  --shadow-xs: 0px 2px 4px 0px rgba(0,0,0, 0.25);
+  --shadow-sm: 0px 2px 8px 0px rgba(0,0,0, 0.30), 0px 1px 2px -1px rgba(0,0,0, 0.20);
+  --shadow: 0px 4px 12px 0px rgba(0,0,0, 0.35), 0px 2px 4px -2px rgba(0,0,0, 0.25);
+  --shadow-md: 0px 6px 16px 0px rgba(0,0,0, 0.40), 0px 4px 8px -2px rgba(0,0,0, 0.30);
+  --shadow-lg: 0px 10px 24px 0px rgba(0,0,0, 0.45), 0px 6px 12px -4px rgba(0,0,0, 0.30);
+  --shadow-xl: 0px 16px 32px 0px rgba(0,0,0, 0.50), 0px 8px 16px -6px rgba(0,0,0, 0.35);
+  --shadow-2xl: 0px 24px 48px 0px rgba(0,0,0, 0.55);
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --primary-border: hsl(var(--primary));
+  --secondary-border: hsl(var(--secondary));
+  --muted-border: hsl(var(--muted));
+  --accent-border: hsl(var(--accent));
+  --destructive-border: hsl(var(--destructive));
+}
+
+/* ==========================================
+   5. BASE LAYER (Elementos Nativos)
+   ========================================== */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   6. COMPONENTES E EFEITOS (Cursor, Glass, Etc)
+   ========================================== */
+* { cursor: none !important; }
+
+#custom-cursor {
+  width: 10px;
+  height: 10px;
+  background-color: #A9927D;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 99999;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  mix-blend-mode: multiply;
+}
+
+#custom-cursor-ring {
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid rgba(169, 146, 125, 0.5);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 99998;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+  transform: translate(-50%, -50%);
+}
+
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #A9927D, #634933);
+  z-index: 9999;
+  transition: width 0.1s linear;
+}
+
+.header-glass {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(248, 249, 250, 0.85);
+  border-bottom: 1px solid rgba(169, 146, 125, 0.2);
+}
+
+.dark .header-glass {
+  background: rgba(44, 42, 41, 0.90);
+  border-bottom: 1px solid rgba(169, 146, 125, 0.15);
+}
+
+.text-gold { color: #A9927D; }
+.bg-gold { background-color: #A9927D; }
+.bg-gold * { color: white !important; }
+
+.section-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #A9927D, transparent);
+  margin: 0 auto;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(169,146,125,0.08) 25%, rgba(169,146,125,0.15) 50%, rgba(169,146,125,0.08) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(169, 146, 125, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(169, 146, 125, 0); }
+}
+
+.whatsapp-pulse {
+  animation: pulse-gold 2.5s infinite;
+}
+
+/* ==========================================
+   7. MASONRY GRID (Telas variadas)
+   ========================================== */
+.masonry-grid {
+  columns: 3;
+  column-gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .masonry-grid { columns: 2; }
+}
+
+@media (max-width: 480px) {
+  .masonry-grid { columns: 1; }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+/* ==========================================
+   8. GALERIA DE ACOMODAÇÕES (CARROSSEL)
+   ========================================== */
+.carousel-container {
+  width: 100%;
+  height: 60vh; /* 25% menor */
+  overflow-x: auto;
+  display: flex;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  position: relative;
+}
+
+.carousel-container::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  flex: 0 0 66.66%; /* Exibe 1.5 imagens */
+  height: 100%;
+  scroll-snap-align: start;
+  padding: 0 8px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 1.2s cubic-bezier(0.2, 1, 0.3, 1) !important;
+}
+
+/* Efeito Cinematográfico no Hover */
+.group {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.group:hover {
+  transform: translateY(-5px);
+  z-index: 10;
+}
+
+.group:hover img {
+  transform: scale(1.08) rotate(-1deg) !important;
+  filter: brightness(0.7) contrast(1.1) !important;
+}
+
+/* Overlay Escuro Elegante */
+.group::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.3));
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.group:hover::after {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  #galeria .grid {
+    padding: 0 !important;
+    gap: 4px !important;
+  }
+}
+
+/* ==========================================
+   9. TAILWIND UTILITIES ADICIONAIS
+   ========================================== */
+@layer utilities {
+  input[type="search"]::-webkit-search-cancel-button { @apply hidden; }
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+  .no-default-hover-elevate {}
+  .no-default-active-elevate {}
+  /* ... Demais classes de hover-elevate nativas do Tailwind/UI ... */
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after { background-color: var(--elevate-1); }
+}
+/* Estilos Resort Natureza */
+.text-nature { color: #286B43; }
+.bg-nature { background-color: #286B43; }
+.bg-nature-dark { background-color: #1A4D2F; }
+
+/* Mascara de Pincel (Brush Stroke) */
+.mask-brush {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='100' height='100' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,5 Q10,0 20,8 T40,5 T60,10 T80,2 T100,5 L100,95 Q90,100 80,92 T60,95 T40,90 T20,98 T0,95 Z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 100% 100%;
+  mask-image: url("data:image/svg+xml,%3Csvg width='100' height='100' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,5 Q10,0 20,8 T40,5 T60,10 T80,2 T100,5 L100,95 Q90,100 80,92 T60,95 T40,90 T20,98 T0,95 Z'/%3E%3C/svg%3E");
+  mask-size: 100% 100%;
+}
+
+.mask-brush-heavy {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='100' height='100' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5,0 Q25,15 50,0 T95,0 L100,100 Q75,85 50,100 T5,100 Z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 100% 100%;
+}

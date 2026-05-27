@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "accommodations": "Acomodações",
+    "amenities": "Comodidades",
+    "gallery": "Galeria",
+    "loyalty": "Clube Fidelidade",
+    "checkin": "Check-in",
+    "testimonials": "Depoimentos",
+    "contact": "Contato",
+    "faq": "FAQ",
+    "location": "Localização"
+  },
+  "header": {
+    "quote": "Cotação",
+    "reserve": "Reservar",
+    "darkMode": "Modo Escuro",
+    "lightMode": "Modo Claro"
+  },
+  "hero": {
+    "image": "https://i.ibb.co/7DMK1Jt/IMG-20260415-WA0021.jpg",
+    "title": "WS Hotel",
+    "morning": "Bom dia! O café da manhã do WS Central já está pronto.",
+    "afternoon": "Boa tarde! Descanse e relaxe no WS Hotel.",
+    "evening": "Boa noite! Que tal relaxar no WS Charme hoje?",
+    "subtitle": "Três formas de se hospedar, um só cuidado.",
+    "cta_quote": "Solicitar Cotação",
+    "cta_reserve": "Reservar Agora",
+    "weekly_offer": "Oferta da Semana",
+    "visitors_live": "pessoas estão visualizando agora"
+  },
+  "about": {
+    "title": "Sobre o WS Hotel",
+    "subtitle": "Duas formas de se hospedar, um só cuidado",
+    "text": "O WS Hotel nasceu com um propósito simples e verdadeiro: oferecer acolhimento de qualidade para quem passa por Ribeirãozinho - MT. Com duas unidades distintas, o WS Central e o WS Charme, o hotel atende diferentes perfis de hóspedes sem abrir mão do mesmo padrão de excelência. Mais do que dividir espaços, o WS Hotel conecta formas de hospedar, mantendo um único padrão: qualidade, organização e cuidado."
+  },
+  "accommodations": {
+    "title": "Acomodações",
+    "central": {
+      "name": "WS Central",
+      "tagline": "O essencial bem feito",
+      "description": "Praticidade e conforto para quem precisa de agilidade. Quartos funcionais, café da manhã incluso e Wi-Fi de alta velocidade."
+    },
+    "charme": {
+      "name": "WS Charme",
+      "tagline": "Onde o tempo para",
+      "description": "Uma experiência exclusiva para quem busca sofisticação e tranquilidade. Design cuidadoso, atendimento personalizado e momentos inesquecíveis.",
+      "premium": "Premium Experience"
+    },
+    "per_night": "por diária",
+    "capacity": "Capacidade",
+    "guests": "hóspedes",
+    "amenities": "Comodidades",
+    "reserve": "Reservar",
+    "quote": "Solicitar Cotação",
+    "viewed_today": "pessoas visualizaram este quarto hoje"
+  },
+  "amenities": {
+    "title": "Estrutura e Comodidades",
+    "subtitle": "Tudo o que você precisa para uma estadia perfeita",
+    "wifi": "Wi-Fi Gratuito",
+    "breakfast": "Café da Manhã Incluso",
+    "parking": "Estacionamento Cortesia",
+    "ac": "Ar-Condicionado",
+    "tv": "TV a Cabo",
+    "reception": "Recepção 24h"
+  },
+  "loyalty": {
+    "title": "Clube Fidelidade WS",
+    "subtitle": "Cada estadia te aproxima de uma experiência ainda melhor",
+    "rule1": "5 Pontos — 50% de desconto na próxima diária",
+    "rule2": "10 Pontos — 100% de desconto (diária gratuita!)",
+    "join": "Quero Participar"
+  },
+  "checkin": {
+    "title": "Check-in Online",
+    "subtitle": "Faça seu check-in antecipado e chegue com tudo pronto",
+    "name": "Nome Completo",
+    "cpf": "CPF",
+    "birthdate": "Data de Nascimento",
+    "nationality": "Nacionalidade",
+    "profession": "Profissão",
+    "address": "Endereço Completo",
+    "document": "Número do Documento",
+    "gender": "Sexo",
+    "last_place": "Última Procedência (Cidade/UF)",
+    "next_place": "Próximo Destino (Cidade/UF)",
+    "trip_reason": "Motivo da Viagem",
+    "transport": "Meio de Transporte",
+    "checkin_date": "Data de Check-in",
+    "room": "Número do Quarto",
+    "submit": "Confirmar Check-in",
+    "success": "Check-in realizado! Você receberá um e-mail com o QR Code.",
+    "lgpd": "Autorizo o uso dos meus dados para o processo de hospedagem."
+  },
+  "gallery": {
+    "title": "Galeria",
+    "subtitle": "Conheça nossos espaços",
+    "images": [
+      "https://i.ibb.co/S4GkMH86/IMG-20260415-WA0026.jpg",
+      "https://i.ibb.co/link-da-foto-2.jpg"
+    ]
+  },
+  "testimonials": {
+    "title": "O que dizem nossos hóspedes",
+    "subtitle": "Experiências reais de quem já se hospedou"
+  },
+  "reservation": {
+    "title": "Faça sua Reserva",
+    "subtitle": "Verifique disponibilidade e reserve agora",
+    "name": "Seu Nome",
+    "checkin": "Check-in",
+    "checkout": "Check-out",
+    "category": "Categoria",
+    "guests": "Número de Hóspedes",
+    "total": "Valores a Consultar",
+    "submit": "Solicitar Cotação & Reservar",
+    "whatsapp": "Confirmar via WhatsApp",
+    "lgpd": "Autorizo o uso dos meus dados para contato.",
+    "central": "WS Central",
+    "charme": "WS Charme",
+    "available": "Disponível",
+    "unavailable": "Indisponível"
+  },
+  "policies": {
+    "title": "Políticas do Hotel",
+    "general_title": "Regras Gerais",
+    "checkin_time": "Check-in a partir das 14h",
+    "checkout_time": "Check-out até as 12h",
+    "fnrh": "FNRH obrigatória no check-in",
+    "parking": "Estacionamento cortesia incluso",
+    "breakfast_included": "Café da manhã incluso",
+    "wifi_free": "Wi-Fi gratuito em todas as áreas",
+    "cancellation_title": "Política de Cancelamento",
+    "cancel_14": "Até 14 dias antes: reembolso integral (100%)",
+    "cancel_10": "Até 10 dias antes: reembolso parcial (50%)",
+    "cancel_7": "Até 7 dias ou menos: sem reembolso",
+    "charme_title": "WS Charme — Regras Específicas",
+    "silence": "Silêncio absoluto após as 22h",
+    "no_smoking": "Proibido fumar nas acomodações",
+    "no_pets": "Não aceitamos pets",
+    "reception_only": "Atendimento centralizado na recepção"
+  },
+  "faq": {
+    "title": "Perguntas Frequentes",
+    "subtitle": "Respostas rápidas para suas dúvidas",
+    "concierge": "Falar com Concierge IA",
+    "concierge_sub": "Atendimento 24h via WhatsApp"
+  },
+  "location": {
+    "title": "Nossa Localização",
+    "address": "Couto Magalhães Cuiabá, Ribeirãozinho - MT, CEP: 78613-000, Brasil",
+    "directions": "Como Chegar",
+    "review": "Deixar Avaliação no Google"
+  },
+  "footer": {
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "rights": "Todos os direitos reservados",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram"
+  },
+  "cookies": {
+    "message": "Utilizamos cookies para melhorar sua experiência em nosso site. Ao continuar navegando, você concorda com nossa",
+    "policy": "Política de Privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  }
+}

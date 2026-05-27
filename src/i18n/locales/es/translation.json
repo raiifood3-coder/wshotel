@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "about": "Nosotros",
+    "accommodations": "Alojamiento",
+    "amenities": "Comodidades",
+    "gallery": "Galería",
+    "loyalty": "Club Fidelidad",
+    "checkin": "Check-in",
+    "testimonials": "Testimonios",
+    "contact": "Contacto",
+    "faq": "Preguntas",
+    "location": "Ubicación"
+  },
+  "header": {
+    "quote": "Cotización",
+    "reserve": "Reservar",
+    "darkMode": "Modo Oscuro",
+    "lightMode": "Modo Claro"
+  },
+  "hero": {
+    "image": "https://i.ibb.co/7DMK1Jt/IMG-20260415-WA0021.jpg",
+    "title": "WS Hotel",
+    "morning": "¡Buenos días! El desayuno del WS Central ya está listo.",
+    "afternoon": "¡Buenas tardes! Descanse y relájese en el WS Hotel.",
+    "evening": "¡Buenas noches! ¿Qué tal relajarse en el WS Charme esta noche?",
+    "subtitle": "Dos formas de hospedarse, un solo cuidado.",
+    "cta_quote": "Solicitar Cotización",
+    "cta_reserve": "Reservar Ahora",
+    "weekly_offer": "Oferta de la Semana",
+    "visitors_live": "personas están viendo ahora"
+  },
+  "about": {
+    "title": "Sobre WS Hotel",
+    "subtitle": "Dos formas de hospedarse, un solo cuidado",
+    "text": "El WS Hotel nació con un propósito simple y verdadero: ofrecer hospitalidad de calidad para quienes pasan por Ribeirãozinho - MT. Con dos unidades distintas, WS Central y WS Charme, el hotel atiende diferentes perfiles de huéspedes sin renunciar a la excelencia. Más que compartir espacios, WS Hotel conecta formas de hospedarse, manteniendo un único estándar: calidad, organización y cuidado."
+  },
+  "accommodations": {
+    "title": "Alojamiento",
+    "central": {
+      "name": "WS Central",
+      "tagline": "Lo esencial bien hecho",
+      "description": "Practicidad y comodidad para quienes necesitan agilidad. Habitaciones funcionales, desayuno incluido y Wi-Fi de alta velocidad."
+    },
+    "charme": {
+      "name": "WS Charme",
+      "tagline": "Donde el tiempo se detiene",
+      "description": "Una experiencia exclusiva para quienes buscan sofisticación y tranquilidad. Diseño cuidadoso, servicio personalizado y momentos inolvidables.",
+      "premium": "Premium Experience"
+    },
+    "per_night": "por noche",
+    "capacity": "Capacidad",
+    "guests": "huéspedes",
+    "amenities": "Comodidades",
+    "reserve": "Reservar",
+    "quote": "Solicitar Cotización",
+    "viewed_today": "personas vieron esta habitación hoy"
+  },
+  "amenities": {
+    "title": "Instalaciones y Comodidades",
+    "subtitle": "Todo lo que necesita para una estadía perfecta",
+    "wifi": "Wi-Fi Gratuito",
+    "breakfast": "Desayuno Incluido",
+    "parking": "Estacionamiento Gratuito",
+    "ac": "Aire Acondicionado",
+    "tv": "TV por Cable",
+    "reception": "Recepción 24h"
+  },
+  "loyalty": {
+    "title": "Club Fidelidad WS",
+    "subtitle": "Cada estadía te acerca a una experiencia aún mejor",
+    "rule1": "5 Puntos — 50% de descuento en la próxima estadía",
+    "rule2": "10 Puntos — 100% de descuento (¡noche gratis!)",
+    "join": "Unirse Ahora"
+  },
+  "checkin": {
+    "title": "Check-in Online",
+    "subtitle": "Haga su check-in anticipado y llegue con todo listo",
+    "name": "Nombre Completo",
+    "cpf": "CPF / Documento",
+    "birthdate": "Fecha de Nacimiento",
+    "nationality": "Nacionalidad",
+    "profession": "Profesión",
+    "address": "Dirección Completa",
+    "document": "Número de Documento",
+    "checkin_date": "Fecha de Check-in",
+    "room": "Número de Habitación",
+    "submit": "Confirmar Check-in",
+    "success": "¡Check-in realizado! Recibirá un correo con el código QR.",
+    "lgpd": "Autorizo el uso de mis datos para el proceso de hospedaje."
+  },
+  "gallery": {
+    "title": "Galería",
+    "subtitle": "Conozca nuestros espacios"
+  },
+  "testimonials": {
+    "title": "Lo que dicen nuestros huéspedes",
+    "subtitle": "Experiencias reales de quienes se hospedaron"
+  },
+  "reservation": {
+    "title": "Haga su Reserva",
+    "subtitle": "Verifique disponibilidad y reserve ahora",
+    "name": "Su Nombre",
+    "checkin": "Check-in",
+    "checkout": "Check-out",
+    "category": "Categoría",
+    "guests": "Número de Huéspedes",
+    "total": "Total Estimado",
+    "submit": "Solicitar Cotización y Reservar",
+    "whatsapp": "Confirmar por WhatsApp",
+    "lgpd": "Autorizo el uso de mis datos para contacto.",
+    "central": "WS Central",
+    "charme": "WS Charme",
+    "available": "Disponible",
+    "unavailable": "No Disponible"
+  },
+  "policies": {
+    "title": "Políticas del Hotel",
+    "general_title": "Reglas Generales",
+    "checkin_time": "Check-in desde las 14:00",
+    "checkout_time": "Check-out hasta las 12:00",
+    "fnrh": "FNRH obligatoria en el check-in",
+    "parking": "Estacionamiento cortesía incluido",
+    "breakfast_included": "Desayuno incluido",
+    "wifi_free": "Wi-Fi gratuito en todas las áreas",
+    "cancellation_title": "Política de Cancelación",
+    "cancel_14": "Hasta 14 días antes: reembolso total (100%)",
+    "cancel_10": "Hasta 10 días antes: reembolso parcial (50%)",
+    "cancel_7": "7 días o menos: sin reembolso",
+    "charme_title": "WS Charme — Reglas Específicas",
+    "silence": "Silencio absoluto después de las 22:00",
+    "no_smoking": "Prohibido fumar en las habitaciones",
+    "no_pets": "No aceptamos mascotas",
+    "reception_only": "Atención centralizada en recepción"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Respuestas rápidas a sus dudas",
+    "concierge": "Hablar con Conserje IA",
+    "concierge_sub": "Atención 24h por WhatsApp"
+  },
+  "location": {
+    "title": "Nuestra Ubicación",
+    "address": "Couto Magalhães Cuiabá, Ribeirãozinho - MT, CEP: 78613-000, Brasil",
+    "directions": "Cómo Llegar",
+    "review": "Dejar Reseña en Google"
+  },
+  "footer": {
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Uso",
+    "rights": "Todos los derechos reservados",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram"
+  },
+  "cookies": {
+    "message": "Utilizamos cookies para mejorar su experiencia. Al continuar navegando, acepta nuestra",
+    "policy": "Política de Privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  }
+}

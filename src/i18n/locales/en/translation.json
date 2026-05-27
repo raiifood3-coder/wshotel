@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "about": "About",
+    "accommodations": "Accommodations",
+    "amenities": "Amenities",
+    "gallery": "Gallery",
+    "loyalty": "Loyalty Club",
+    "checkin": "Check-in",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "location": "Location"
+  },
+  "header": {
+    "quote": "Quote",
+    "reserve": "Book Now",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "hero": {
+    "morning": "Good morning! WS Central breakfast is ready.",
+    "afternoon": "Good afternoon! Rest and relax at WS Hotel.",
+    "evening": "Good evening! How about relaxing at WS Charme tonight?",
+    "subtitle": "Two ways to stay, one standard of care.",
+    "cta_quote": "Request Quote",
+    "cta_reserve": "Book Now",
+    "weekly_offer": "Weekly Offer",
+    "visitors_live": "people are viewing now"
+  },
+  "about": {
+    "title": "About WS Hotel",
+    "subtitle": "Two ways to stay, one standard of care",
+    "text": "WS Hotel was born with a simple and true purpose: to offer quality hospitality for those passing through Ribeirãozinho - MT. With two distinct units, WS Central and WS Charme, the hotel serves different guest profiles without compromising on excellence. More than sharing spaces, WS Hotel connects hosting styles, maintaining a single standard: quality, organization, and care."
+  },
+  "accommodations": {
+    "title": "Accommodations",
+    "central": {
+      "name": "WS Central",
+      "tagline": "The essentials done right",
+      "description": "Practicality and comfort for those who need agility. Functional rooms, breakfast included, and high-speed Wi-Fi."
+    },
+    "charme": {
+      "name": "WS Charme",
+      "tagline": "Where time stands still",
+      "description": "An exclusive experience for those seeking sophistication and tranquility. Thoughtful design, personalized service, and unforgettable moments.",
+      "premium": "Premium Experience"
+    },
+    "per_night": "per night",
+    "capacity": "Capacity",
+    "guests": "guests",
+    "amenities": "Amenities",
+    "reserve": "Book",
+    "quote": "Request Quote",
+    "viewed_today": "people viewed this room today"
+  },
+  "amenities": {
+    "title": "Facilities & Amenities",
+    "subtitle": "Everything you need for a perfect stay",
+    "wifi": "Free Wi-Fi",
+    "breakfast": "Breakfast Included",
+    "parking": "Free Parking",
+    "ac": "Air Conditioning",
+    "tv": "Cable TV",
+    "reception": "24h Reception"
+  },
+  "loyalty": {
+    "title": "WS Loyalty Club",
+    "subtitle": "Each stay brings you closer to an even better experience",
+    "rule1": "5 Points — 50% discount on next stay",
+    "rule2": "10 Points — 100% discount (free night!)",
+    "join": "Join Now"
+  },
+  "checkin": {
+    "title": "Online Check-in",
+    "subtitle": "Check in early and arrive with everything ready",
+    "name": "Full Name",
+    "cpf": "CPF / ID",
+    "birthdate": "Date of Birth",
+    "nationality": "Nationality",
+    "profession": "Profession",
+    "address": "Full Address",
+    "document": "Document Number",
+    "checkin_date": "Check-in Date",
+    "room": "Room Number",
+    "submit": "Confirm Check-in",
+    "success": "Check-in done! You will receive an email with your QR Code.",
+    "lgpd": "I authorize the use of my data for the hosting process."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Discover our spaces"
+  },
+  "testimonials": {
+    "title": "What our guests say",
+    "subtitle": "Real experiences from guests who stayed with us"
+  },
+  "reservation": {
+    "title": "Book Your Stay",
+    "subtitle": "Check availability and book now",
+    "name": "Your Name",
+    "checkin": "Check-in",
+    "checkout": "Check-out",
+    "category": "Category",
+    "guests": "Number of Guests",
+    "total": "Estimated Total",
+    "submit": "Request Quote & Book",
+    "whatsapp": "Confirm via WhatsApp",
+    "lgpd": "I authorize the use of my data for contact.",
+    "central": "WS Central",
+    "charme": "WS Charme",
+    "available": "Available",
+    "unavailable": "Unavailable"
+  },
+  "policies": {
+    "title": "Hotel Policies",
+    "general_title": "General Rules",
+    "checkin_time": "Check-in from 2:00 PM",
+    "checkout_time": "Check-out by 12:00 PM",
+    "fnrh": "FNRH registration required at check-in",
+    "parking": "Complimentary parking included",
+    "breakfast_included": "Breakfast included",
+    "wifi_free": "Free Wi-Fi in all areas",
+    "cancellation_title": "Cancellation Policy",
+    "cancel_14": "Up to 14 days before: full refund (100%)",
+    "cancel_10": "Up to 10 days before: partial refund (50%)",
+    "cancel_7": "7 days or less: no refund",
+    "charme_title": "WS Charme — Specific Rules",
+    "silence": "Absolute silence after 10:00 PM",
+    "no_smoking": "Smoking prohibited in accommodations",
+    "no_pets": "Pets not accepted",
+    "reception_only": "Service centralized at reception"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Quick answers to your questions",
+    "concierge": "Talk to AI Concierge",
+    "concierge_sub": "24h support via WhatsApp"
+  },
+  "location": {
+    "title": "Our Location",
+    "address": "Couto Magalhães Cuiabá, Ribeirãozinho - MT, ZIP: 78613-000, Brazil",
+    "directions": "Get Directions",
+    "review": "Leave a Google Review"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "rights": "All rights reserved",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram"
+  },
+  "cookies": {
+    "message": "We use cookies to improve your experience on our website. By continuing, you agree to our",
+    "policy": "Privacy Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

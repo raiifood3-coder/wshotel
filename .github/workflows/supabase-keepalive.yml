@@ -1,0 +1,27 @@
+name: Supabase Keep Alive
+
+on:
+  schedule:
+    # Roda a cada 4 dias às 10:00 UTC (garante que nunca passe de 7 dias de inatividade)
+    - cron: '0 10 */4 * *'
+  workflow_dispatch: # Permite rodar manualmente clicando em um botão no GitHub
+
+jobs:
+  ping-supabase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase APIs
+        run: |
+          echo "Pinging Projetos do Supabase..."
+          
+          # Substitua 'seu-project-id' pelo ID real do seu projeto Supabase (o que fica na URL)
+          # Exemplo: se sua URL for https://abc123xyz.supabase.co, o ID é abc123xyz
+          
+          # Projeto 1
+          curl -s -o /dev/null -w "Status: %{http_code}\n" https://${{ secrets.SUPABASE_PROJECT_ID_1 }}.supabase.co/rest/v1/
+          
+          # Se você não quiser usar GitHub Secrets (variáveis ocultas), pode colocar o ID direto assim:
+          # curl -s -o /dev/null -w "Status: %{http_code}\n" https://SEU_PROJETO_AQUI.supabase.co/rest/v1/
+          
+          # Projeto 2 (se tiver mais de um)
+          # curl -s -o /dev/null -w "Status: %{http_code}\n" https://${{ secrets.SUPABASE_PROJECT_ID_2 }}.supabase.co/rest/v1/
